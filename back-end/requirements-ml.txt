@@ -1,0 +1,5 @@
+# Semantic similarity with Sentence Transformers (all-MiniLM-L6-v2).
+# Installs PyTorch, so it needs roughly 1.5-2 GB of disk space.
+# Without it, the app automatically falls back to TF-IDF similarity.
+-r requirements.txt
+sentence-transformers>=3.0

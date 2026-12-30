@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+/*
+  Skill Intelligence design tokens
+  Yellow top bar, white pages, black buttons, real skill logos.
+*/
+@theme {
+  --color-sun: #ffd02b;
+  --color-sun-deep: #f2b705;
+  --color-sun-soft: #fff6cc;
+  --color-sun-wash: #fffbea;
+  --color-ink: #1c1c1c;
+  --color-ink-soft: #3d3d3d;
+  --color-muted: #696969;
+  --color-faint: #9c9c9c;
+  --color-line: #e8e8e8;
+  --color-line-soft: #f2f2f2;
+  --color-page: #ffffff;
+  --color-go: #24963f;
+  --color-go-soft: #e6f4ea;
+  --color-hot: #d93025;
+  --color-hot-soft: #fdecea;
+  --color-warm: #b26a00;
+  --color-warm-soft: #fff1d6;
+  --color-tag: #256fef;
+  --color-tag-soft: #e8f0fe;
+
+  --font-sans: var(--font-jakarta), "Segoe UI", system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgba(28, 28, 28, 0.04), 0 4px 14px rgba(28, 28, 28, 0.06);
+  --shadow-lift: 0 2px 4px rgba(28, 28, 28, 0.06), 0 10px 28px rgba(28, 28, 28, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-sun);
+  color: var(--color-ink);
+}
+
+/* Keyboard focus is always visible */
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Form fields used on login, register and inside modules */
+.field {
+  width: 100%;
+  border: 1px solid var(--color-line);
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--color-ink);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.field::placeholder {
+  color: var(--color-faint);
+}
+
+.field:focus {
+  outline: none;
+  border-color: var(--color-ink);
+  box-shadow: 0 0 0 3px rgba(255, 208, 43, 0.55);
+}
+
+/* Hide scrollbars on horizontal chip / tab rows but keep them scrollable */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

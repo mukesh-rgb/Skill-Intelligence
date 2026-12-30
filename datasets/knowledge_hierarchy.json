@@ -1,0 +1,3181 @@
+{
+  "version": "1.0",
+  "description": "Knowledge hierarchy: Skill -> Topic (competency level) -> Subtopic. Difficulty and importance are 1-5. Topic prerequisites: each level requires the previous level of the same skill; cross-skill prerequisites are listed per skill.",
+  "skills": [
+    {
+      "name": "Python",
+      "category": "Programming Languages",
+      "description": "General-purpose programming language used across data, AI and backend work.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Variables and Data Types",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Operators and Expressions",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Control Flow (if/else)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Loops (for/while)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Strings and String Methods",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Lists, Tuples, Sets and Dictionaries",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Input/Output and Basic Debugging",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Functions and Arguments",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Modules and Packages (pip, venv)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Exception Handling",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "File Handling (CSV, JSON, text)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "List/Dict Comprehensions",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Object-Oriented Programming (classes, inheritance)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Lambda, map and filter",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Decorators",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Generators and Iterators",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Context Managers",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Type Hints",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Multithreading and Multiprocessing",
+              "importance": 2,
+              "difficulty": 5
+            },
+            {
+              "name": "Async Programming (asyncio)",
+              "importance": 2,
+              "difficulty": 5
+            },
+            {
+              "name": "Memory Management and Performance",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SQL",
+      "category": "Databases",
+      "description": "Language for querying and managing relational databases.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "SELECT, WHERE and ORDER BY",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Aggregate Functions (COUNT, SUM, AVG)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "GROUP BY and HAVING",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "INNER and OUTER JOINs",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Data Types and NULL Handling",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "INSERT, UPDATE and DELETE",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Subqueries",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Common Table Expressions (CTEs)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "CASE Expressions",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Window Functions (ROW_NUMBER, RANK, LAG)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Date and String Functions",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Database Design and Normalization",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Primary Keys, Foreign Keys and Constraints",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Indexes and Query Optimization",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Execution Plans",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Views and Stored Procedures",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Transactions and Isolation Levels",
+              "importance": 2,
+              "difficulty": 5
+            },
+            {
+              "name": "Recursive Queries",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Excel",
+      "category": "Data Analysis & BI",
+      "description": "Spreadsheet tool for data entry, calculation and reporting.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Cell References and Basic Formulas",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Sorting and Filtering",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Formatting and Conditional Formatting",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Basic Charts",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Common Functions (SUM, IF, COUNTIF)",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Lookup Functions (VLOOKUP, XLOOKUP, INDEX-MATCH)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Pivot Tables and Pivot Charts",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Data Validation and Cleaning",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Text and Date Functions",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Dashboards in Excel",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Power Query",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Power Pivot and Data Model",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "What-If Analysis and Solver",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Dynamic Array Functions",
+              "importance": 2,
+              "difficulty": 5
+            },
+            {
+              "name": "VBA Macros",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Power BI",
+      "category": "Data Analysis & BI",
+      "description": "Microsoft business intelligence tool for data models and interactive reports.",
+      "prerequisites": [
+        {
+          "skill": "Microsoft Excel",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Connecting to Data Sources",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Power BI Desktop Interface",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Basic Visuals and Formatting",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Filters and Slicers",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Publishing Reports",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Data Transformation with Power Query",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Data Modeling and Relationships (star schema)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "DAX Basics (calculated columns, measures)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Interactive Dashboards and Drill-through",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Time Intelligence in DAX",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Advanced DAX (CALCULATE, filter context)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Row-Level Security",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Performance Optimization",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Power BI Service, Workspaces and Refresh",
+              "importance": 2,
+              "difficulty": 5
+            },
+            {
+              "name": "Deployment Pipelines",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tableau",
+      "category": "Data Analysis & BI",
+      "description": "Visual analytics platform for building dashboards.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Connecting to Data",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Dimensions and Measures",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Basic Charts",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Filters",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Calculated Fields",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Table Calculations",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Dashboards and Actions",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Maps and Geographic Data",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Level of Detail (LOD) Expressions",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Parameters",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Performance and Extracts",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Tableau Server and Cloud Publishing",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Statistics",
+      "category": "Statistics & Mathematics",
+      "description": "Methods to summarise data and draw conclusions under uncertainty.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Descriptive Statistics (mean, median, mode)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Measures of Spread (variance, standard deviation)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Data Distributions",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Basic Probability",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Sampling Methods",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Probability Distributions (normal, binomial, Poisson)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Central Limit Theorem",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Confidence Intervals",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Hypothesis Testing (t-test, chi-square)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Correlation and Covariance",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Linear Regression Analysis",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "A/B Testing and Experiment Design",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "ANOVA",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Bayesian Statistics",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Time Series Analysis",
+              "importance": 2,
+              "difficulty": 5
+            },
+            {
+              "name": "Non-parametric Tests",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Linear Algebra",
+      "category": "Statistics & Mathematics",
+      "description": "Vectors and matrices, the maths behind machine learning.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Vectors and Vector Operations",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Matrices and Matrix Operations",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Dot Product",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Matrix Multiplication and Inverses",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Systems of Linear Equations",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Eigenvalues and Eigenvectors",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Singular Value Decomposition (SVD)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Matrix Calculus and Gradients",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "PCA from a Linear Algebra View",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pandas",
+      "category": "Python Libraries",
+      "description": "Python library for working with tabular data.",
+      "prerequisites": [
+        {
+          "skill": "Python",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Series and DataFrames",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Reading and Writing Data (CSV, Excel)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Selecting and Filtering Rows/Columns",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Sorting and Basic Statistics",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Handling Missing Data",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "GroupBy and Aggregation",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Merging, Joining and Concatenating",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Data Cleaning and Type Conversion",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Apply and Vectorized Operations",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Pivot Tables and Reshaping (melt, pivot)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Time Series in Pandas",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "MultiIndex",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Performance with Large Datasets",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NumPy",
+      "category": "Python Libraries",
+      "description": "Python library for fast numerical arrays.",
+      "prerequisites": [
+        {
+          "skill": "Python",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Creating Arrays",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Indexing and Slicing",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Basic Array Operations",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Broadcasting",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Vectorization",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Aggregations and Statistics",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Reshaping Arrays",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Linear Algebra with NumPy",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Random Number Generation",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Memory Layout and Performance",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data Visualization",
+      "category": "Data Analysis & BI",
+      "description": "Presenting data visually to communicate insights.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Choosing the Right Chart",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Bar, Line and Pie Charts",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Matplotlib Basics",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Seaborn Statistical Plots",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Plotly Interactive Charts",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Storytelling with Data",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Dashboard Design Principles",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Visualizing High-Dimensional Data",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Custom and Advanced Visualizations",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Accessibility in Visualizations",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "category": "Machine Learning",
+      "description": "Algorithms that learn patterns from data to make predictions.",
+      "prerequisites": [
+        {
+          "skill": "Python",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Statistics",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Supervised vs Unsupervised Learning",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Train/Test Split",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Linear Regression",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Logistic Regression",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Evaluation Metrics (accuracy, precision, recall, F1)",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Decision Trees and Random Forests",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "K-Nearest Neighbors",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Support Vector Machines",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Clustering (K-Means, Hierarchical)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Feature Engineering and Scaling",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Cross-Validation",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Bias-Variance Tradeoff and Overfitting",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Regularization (L1, L2)",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Gradient Boosting (XGBoost, LightGBM)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Hyperparameter Tuning",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Dimensionality Reduction (PCA, t-SNE)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Handling Imbalanced Data",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Model Interpretability (SHAP)",
+              "importance": 2,
+              "difficulty": 5
+            },
+            {
+              "name": "Recommendation Systems",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scikit-learn",
+      "category": "Machine Learning",
+      "description": "Python library for classical machine learning.",
+      "prerequisites": [
+        {
+          "skill": "Python",
+          "level": "Intermediate"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Estimator API (fit, predict)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Preprocessing (StandardScaler, encoders)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Train/Test Split in scikit-learn",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Pipelines and ColumnTransformer",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Model Selection (GridSearchCV)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Metrics Module",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Custom Transformers",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Model Persistence (joblib)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Feature Selection Methods",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Deep Learning",
+      "category": "Deep Learning",
+      "description": "Neural-network based machine learning.",
+      "prerequisites": [
+        {
+          "skill": "Machine Learning",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Linear Algebra",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Neural Network Basics (neurons, layers)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Activation Functions",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Loss Functions",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Gradient Descent and Backpropagation",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Convolutional Neural Networks (CNNs)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Recurrent Neural Networks and LSTMs",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Optimizers (Adam, SGD)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Regularization (dropout, batch norm)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Transfer Learning",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Attention and Transformer Architecture",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Generative Models (GANs, VAEs)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Model Deployment and Optimization",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Distributed Training",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PyTorch",
+      "category": "Deep Learning",
+      "description": "Deep learning framework.",
+      "prerequisites": [
+        {
+          "skill": "Python",
+          "level": "Intermediate"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Tensors and Operations",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Autograd",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Building Models with nn.Module",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Datasets and DataLoaders",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Training Loops",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Saving and Loading Models",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "GPU Training",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Custom Layers and Losses",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Mixed Precision Training",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "TorchScript and Model Export",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TensorFlow",
+      "category": "Deep Learning",
+      "description": "Deep learning framework with the Keras API.",
+      "prerequisites": [
+        {
+          "skill": "Python",
+          "level": "Intermediate"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Tensors in TensorFlow",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Keras Sequential API",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Compiling and Training Models",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Keras Functional API",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Callbacks",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "tf.data Pipelines",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Custom Training Loops",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "TensorFlow Serving",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "TensorFlow Lite",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Natural Language Processing",
+      "category": "NLP",
+      "description": "Processing and understanding human language with computers.",
+      "prerequisites": [
+        {
+          "skill": "Python",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Machine Learning",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Text Preprocessing (tokenization, stopwords)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Stemming and Lemmatization",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Bag of Words and TF-IDF",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Regular Expressions for Text",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Word Embeddings (Word2Vec, GloVe)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Text Classification",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Named Entity Recognition",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Sentiment Analysis",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "spaCy and NLTK Pipelines",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Transformers and BERT",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Sequence-to-Sequence Models",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Semantic Similarity and Sentence Embeddings",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Topic Modeling (LDA)",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Large Language Models",
+      "category": "NLP",
+      "description": "Building applications with large language models.",
+      "prerequisites": [
+        {
+          "skill": "Natural Language Processing",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "How LLMs Work (tokens, context window)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Prompt Engineering",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Using LLM APIs",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Embeddings and Vector Databases",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Retrieval-Augmented Generation (RAG)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "LangChain and Orchestration Frameworks",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Evaluating LLM Outputs",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Fine-Tuning (LoRA, PEFT)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "AI Agents and Tool Use",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "LLM Safety and Guardrails",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Serving and Optimizing LLMs",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MLOps",
+      "category": "Machine Learning",
+      "description": "Practices for deploying and maintaining ML models in production.",
+      "prerequisites": [
+        {
+          "skill": "Machine Learning",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Git",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "ML Lifecycle Overview",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Experiment Tracking (MLflow)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Model Versioning",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Model Serving with APIs",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Containerizing Models",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "CI/CD for ML",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Model Monitoring and Drift Detection",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Feature Stores",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Orchestrating ML Pipelines",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Docker",
+      "category": "Tools & DevOps",
+      "description": "Containers for packaging and running applications.",
+      "prerequisites": [
+        {
+          "skill": "Linux",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Containers vs Virtual Machines",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Images and Containers",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Basic Docker Commands",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Writing Dockerfiles",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Volumes and Networking",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Docker Compose",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Multi-stage Builds",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Image Optimization and Security",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Container Orchestration Basics (Kubernetes)",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Git",
+      "category": "Tools & DevOps",
+      "description": "Version control for code.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Repositories, Commits and Staging",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Branching and Merging",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "GitHub Basics (push, pull, clone)",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Pull Requests and Code Review",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Resolving Merge Conflicts",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Rebasing",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Git Workflows (Git Flow, trunk-based)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Git Hooks",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Advanced History (cherry-pick, bisect)",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Linux",
+      "category": "Tools & DevOps",
+      "description": "Operating system used on most servers.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "File System Navigation",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "File Permissions",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Basic Shell Commands",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Shell Scripting (Bash)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Process Management",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Package Management",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Networking Commands",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "System Monitoring and Logs",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Cron Jobs and Automation",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "REST APIs",
+      "category": "Web Development",
+      "description": "Designing and using HTTP APIs.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "HTTP Methods and Status Codes",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "JSON and Request/Response",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Consuming APIs (fetch, requests)",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Designing RESTful Endpoints",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Authentication (JWT, OAuth)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Input Validation and Error Handling",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "API Documentation (OpenAPI)",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Rate Limiting and Caching",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "API Versioning",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "API Security (CORS, OWASP)",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "category": "Web Development",
+      "description": "Python framework for building APIs.",
+      "prerequisites": [
+        {
+          "skill": "Python",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "REST APIs",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Path and Query Parameters",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Pydantic Models",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Automatic Docs (Swagger)",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Dependency Injection",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Database Integration (SQLAlchemy)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Authentication in FastAPI",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Async Endpoints",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Background Tasks",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Testing FastAPI Apps",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data Structures and Algorithms",
+      "category": "CS Fundamentals",
+      "description": "Core data structures and problem-solving techniques.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Arrays and Strings",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Time and Space Complexity (Big-O)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Searching and Sorting",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Hash Maps and Sets",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Stacks and Queues",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Linked Lists",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Trees and Binary Search Trees",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Recursion",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Two Pointers and Sliding Window",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Graphs (BFS, DFS)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Dynamic Programming",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Heaps and Priority Queues",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Greedy Algorithms",
+              "importance": 2,
+              "difficulty": 5
+            },
+            {
+              "name": "Tries",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HTML",
+      "category": "Web Development",
+      "description": "Markup language that structures web pages.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Document Structure",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Text, Links and Images",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Lists and Tables",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Forms and Inputs",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Semantic HTML",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Accessibility (ARIA)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "SEO Basics",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Web Components",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Performance and Resource Loading",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CSS",
+      "category": "Web Development",
+      "description": "Styling language for web pages.",
+      "prerequisites": [
+        {
+          "skill": "HTML",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Selectors and Specificity",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Box Model",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Colors, Fonts and Units",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Flexbox",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "CSS Grid",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Responsive Design and Media Queries",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Utility CSS (Tailwind)",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Animations and Transitions",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "CSS Architecture (BEM, modules)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "CSS Variables and Theming",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "category": "Programming Languages",
+      "description": "Programming language of the web.",
+      "prerequisites": [
+        {
+          "skill": "HTML",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Variables and Data Types",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Functions",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Control Flow and Loops",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Arrays and Objects",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "DOM Manipulation",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Events",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "ES6+ Features (arrow functions, destructuring)",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Promises and Async/Await",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Fetch API",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Modules",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Error Handling",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Closures and Scope",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Prototypes and Classes",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Event Loop",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Performance Optimization",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "category": "Programming Languages",
+      "description": "Typed superset of JavaScript.",
+      "prerequisites": [
+        {
+          "skill": "JavaScript",
+          "level": "Intermediate"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Basic Types",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Interfaces and Type Aliases",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Generics",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Union and Intersection Types",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Type Narrowing",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Utility Types",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Declaration Files",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "React",
+      "category": "Web Development",
+      "description": "JavaScript library for building user interfaces.",
+      "prerequisites": [
+        {
+          "skill": "JavaScript",
+          "level": "Intermediate"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Components and JSX",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Props",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "State (useState)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Event Handling",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Lists and Keys",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "useEffect and Side Effects",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Forms in React",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "React Router",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Context API",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Custom Hooks",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Performance Optimization (memo, useMemo)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "State Management (Redux, Zustand)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Testing React Components",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Server Components",
+              "importance": 2,
+              "difficulty": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Next.js",
+      "category": "Web Development",
+      "description": "React framework for full-stack web apps.",
+      "prerequisites": [
+        {
+          "skill": "React",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "App Router and File-based Routing",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Pages and Layouts",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Linking and Navigation",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Data Fetching",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Server and Client Components",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "API Route Handlers",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Rendering Strategies (SSR, SSG, ISR)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Middleware",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Deployment on Vercel",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Node.js",
+      "category": "Web Development",
+      "description": "JavaScript runtime for servers.",
+      "prerequisites": [
+        {
+          "skill": "JavaScript",
+          "level": "Intermediate"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Node Runtime and npm",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Modules (CommonJS, ES Modules)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "File System Module",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Express.js Basics",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Middleware",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Building REST APIs with Express",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Environment Variables",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Streams and Buffers",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Authentication and Security",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Scaling Node Apps",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "category": "Databases",
+      "description": "Document-oriented NoSQL database.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Documents and Collections",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "CRUD Operations",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Indexes",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Aggregation Pipeline",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Mongoose ODM",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Schema Design Patterns",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Replication and Sharding",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data Warehousing",
+      "category": "Big Data",
+      "description": "Storing and modelling data for analytics.",
+      "prerequisites": [
+        {
+          "skill": "SQL",
+          "level": "Intermediate"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "OLTP vs OLAP",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Fact and Dimension Tables",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Star and Snowflake Schemas",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Slowly Changing Dimensions",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Cloud Warehouses (BigQuery, Snowflake, Redshift)",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Partitioning and Clustering",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Data Lakehouse Concepts",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Cost and Performance Optimization",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ETL",
+      "category": "Data Analysis & BI",
+      "description": "Extracting, transforming and loading data between systems.",
+      "prerequisites": [
+        {
+          "skill": "SQL",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Python",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "ETL vs ELT",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Data Extraction from Files and APIs",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Data Transformation and Validation",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Incremental Loads",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Data Quality Checks",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "dbt for Transformations",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Change Data Capture",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Apache Spark",
+      "category": "Big Data",
+      "description": "Distributed data processing engine.",
+      "prerequisites": [
+        {
+          "skill": "Python",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "SQL",
+          "level": "Fundamentals"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Spark Architecture (driver, executors)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "RDDs and DataFrames",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "PySpark Basics",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Spark SQL",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Transformations vs Actions",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Joins and Aggregations at Scale",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Partitioning and Performance Tuning",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Structured Streaming",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Spark MLlib",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Airflow",
+      "category": "Big Data",
+      "description": "Workflow orchestration for data pipelines.",
+      "prerequisites": [
+        {
+          "skill": "Python",
+          "level": "Intermediate"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "DAGs and Tasks",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "Operators",
+              "importance": 5,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "Scheduling and Backfills",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "XComs and Task Dependencies",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Sensors",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Dynamic DAGs",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Production Deployment and Monitoring",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AWS",
+      "category": "Cloud",
+      "description": "Amazon Web Services cloud platform.",
+      "prerequisites": [],
+      "topics": [
+        {
+          "name": "Fundamentals",
+          "level": "Fundamentals",
+          "subtopics": [
+            {
+              "name": "Cloud Computing Concepts",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "IAM (users, roles, policies)",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "EC2 Basics",
+              "importance": 5,
+              "difficulty": 2
+            },
+            {
+              "name": "S3 Storage",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "level": "Intermediate",
+          "subtopics": [
+            {
+              "name": "RDS and Managed Databases",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "VPC Networking Basics",
+              "importance": 4,
+              "difficulty": 3
+            },
+            {
+              "name": "Lambda (serverless)",
+              "importance": 4,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "name": "Advanced",
+          "level": "Advanced",
+          "subtopics": [
+            {
+              "name": "Data Services (Glue, Redshift)",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Infrastructure as Code",
+              "importance": 3,
+              "difficulty": 4
+            },
+            {
+              "name": "Cost Optimization",
+              "importance": 3,
+              "difficulty": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

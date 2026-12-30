@@ -1,0 +1,45 @@
+{
+  "description": "Hand-labelled synthetic resume snippets for evaluating skill extraction. 'expected' lists the canonical taxonomy skills a careful human reader would extract. Synthetic data written for testing; not real resumes.",
+  "samples": [
+    {
+      "id": "data-analyst-1",
+      "text": "TECHNICAL SKILLS\nLanguages: Python, SQL\nTools: PowerBI | MS Excel | Tableau\nLibraries: pandas, NumPy, Matplotlib\nPROJECTS\nSales dashboard in Power BI using DAX and Power Query on MySQL data. Cleaned data and did EDA in Jupyter Notebook.",
+      "expected": ["Python", "SQL", "Power BI", "Microsoft Excel", "Tableau", "Pandas", "NumPy", "Matplotlib", "DAX", "Power Query", "MySQL", "Data Visualization", "Data Cleaning", "Exploratory Data Analysis", "Jupyter Notebook"]
+    },
+    {
+      "id": "ml-1",
+      "text": "SKILLS\nPython, scikit-learn, TensorFlow/Keras, PyTorch, OpenCV\nMachine Learning: Random Forest, XGBoost, Logistic Regression, K-Means clustering\nEXPERIENCE\nBuilt a CNN for plant disease classification using transfer learning. Tracked experiments with MLflow and deployed the model with Docker and FastAPI.",
+      "expected": ["Python", "Scikit-learn", "TensorFlow", "Keras", "PyTorch", "OpenCV", "Machine Learning", "Random Forest", "XGBoost", "Logistic Regression", "Clustering", "CNN", "Transfer Learning", "MLOps", "Docker", "FastAPI"]
+    },
+    {
+      "id": "nlp-1",
+      "text": "KEY SKILLS\nNLP, spaCy, NLTK, Hugging Face Transformers, BERT, LangChain, RAG, Sentence Transformers\nPROJECTS\nSentiment analysis on tweets with TF-IDF and logistic regression; named entity recognition pipeline; semantic search over documents using embeddings.",
+      "expected": ["Natural Language Processing", "spaCy", "NLTK", "Transformers", "BERT", "LangChain", "RAG", "Sentence Transformers", "Sentiment Analysis", "Word Embeddings", "Logistic Regression", "Named Entity Recognition"]
+    },
+    {
+      "id": "frontend-1",
+      "text": "TECH STACK\nHTML5, CSS3, JavaScript (ES6), TypeScript, React.js, Next.js, Tailwind CSS, Redux, Git, GitHub\nBuilt responsive web apps and consumed REST APIs. Deployed on Vercel.",
+      "expected": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "Redux", "Git", "GitHub", "REST APIs", "Vercel"]
+    },
+    {
+      "id": "backend-1",
+      "text": "SKILLS\nJava, Spring Boot, Node.js, Express.js, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS, Linux, CI/CD with GitHub Actions\nStrong in data structures and algorithms and OOP.",
+      "expected": ["Java", "Spring Boot", "Node.js", "Express.js", "PostgreSQL", "MongoDB", "Redis", "Docker", "Kubernetes", "AWS", "Linux", "CI/CD", "GitHub", "Data Structures and Algorithms", "Object-Oriented Programming"]
+    },
+    {
+      "id": "data-engineer-1",
+      "text": "CORE COMPETENCIES\nPySpark, Apache Airflow, Kafka, Databricks, Snowflake, BigQuery, SQL, Python, ETL pipelines, data modeling with star schema\nAutomated daily ETL jobs and wrote shell scripts on Ubuntu.",
+      "expected": ["Apache Spark", "Airflow", "Kafka", "Databricks", "Data Warehousing", "BigQuery", "SQL", "Python", "ETL", "Data Modeling", "Bash / Shell Scripting", "Linux"]
+    },
+    {
+      "id": "tricky-1",
+      "text": "SUMMARY\nI excel at teamwork and communication. Ann and I go to the gym.\nSKILLS\nR, C, Excel, Java\nCOURSEWORK\nStatistics, probability and linear algebra.",
+      "expected": ["R", "C", "Microsoft Excel", "Java", "Statistics", "Probability", "Linear Algebra"]
+    },
+    {
+      "id": "variants-1",
+      "text": "SKILLS\nMachine learning models, statistical analysis techniques, Microsoft PowerBI Desktop, scikit learn library, Postgres database\nTools: VS Code, Postman, Google Colab",
+      "expected": ["Machine Learning", "Statistics", "Power BI", "Scikit-learn", "PostgreSQL", "VS Code", "Postman", "Jupyter Notebook"]
+    }
+  ]
+}

@@ -1,0 +1,1735 @@
+{
+  "version": "1.0",
+  "description": "Course catalogue. 'covers' lists the skill and competency level each course teaches (expert-curated). The system additionally maps courses to individual subtopics using semantic similarity between the course description and each subtopic.",
+  "evidence_types": {
+    "official": "Official learning material published by the technology's maintainers",
+    "university": "Course from a university, with public lecture material",
+    "expert": "Taught by a recognised domain expert / industry body, with graded assessments",
+    "platform": "Established learning platform with hands-on exercises",
+    "community": "Well-known free community resource"
+  },
+  "duration_buckets": {
+    "short": "under ~10 hours (approx.)",
+    "medium": "~10-40 hours (approx.)",
+    "long": "40+ hours (approx.)"
+  },
+  "cost_types": {
+    "free": "Free",
+    "freemium": "Free to learn/audit; paid certificate or extras (options vary)",
+    "paid": "Paid"
+  },
+  "courses": [
+    {
+      "title": "The Python Tutorial",
+      "provider": "Python Software Foundation",
+      "url": "https://docs.python.org/3/tutorial/",
+      "level": "Beginner",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official tutorial covering Python syntax, data structures, control flow, functions, modules, errors and exceptions, classes and the standard library.",
+      "covers": [
+        {
+          "skill": "Python",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Python",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "CS50's Introduction to Programming with Python",
+      "provider": "Harvard University (CS50)",
+      "url": "https://cs50.harvard.edu/python/",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "university",
+      "description": "Lectures and problem sets on functions, variables, conditionals, loops, exceptions, libraries, unit tests, file I/O, regular expressions and object-oriented programming in Python.",
+      "covers": [
+        {
+          "skill": "Python",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Python",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Python for Everybody",
+      "provider": "University of Michigan (py4e)",
+      "url": "https://www.py4e.com/",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "university",
+      "description": "Beginner course on Python basics: variables, loops, strings, files, lists, dictionaries, tuples, regular expressions, web data and databases with SQL.",
+      "covers": [
+        {
+          "skill": "Python",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "SQL",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "Kaggle Learn: Python",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/python",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "platform",
+      "description": "Short hands-on lessons on Python syntax, functions, booleans and conditionals, lists, loops and list comprehensions, strings, dictionaries and working with external libraries.",
+      "covers": [
+        {
+          "skill": "Python",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "SQLBolt Interactive Lessons",
+      "provider": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "community",
+      "description": "Interactive SQL exercises: SELECT queries, constraints, filtering and sorting, multi-table queries with JOINs, outer joins, NULLs, expressions, aggregates, GROUP BY, inserting, updating and deleting rows, creating and altering tables.",
+      "covers": [
+        {
+          "skill": "SQL",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "Kaggle Learn: Intro to SQL",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/intro-to-sql",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "platform",
+      "description": "Hands-on SQL with BigQuery: SELECT, FROM, WHERE, GROUP BY, HAVING, COUNT, ORDER BY, dates, AS and WITH (common table expressions) and joining data.",
+      "covers": [
+        {
+          "skill": "SQL",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "Kaggle Learn: Advanced SQL",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/advanced-sql",
+      "level": "Intermediate",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "platform",
+      "description": "JOINs and UNIONs, analytic window functions, nested and repeated data, and writing efficient queries.",
+      "covers": [
+        {
+          "skill": "SQL",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "SQL",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Mode SQL Tutorial",
+      "provider": "Mode",
+      "url": "https://mode.com/sql-tutorial/",
+      "level": "Beginner",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "platform",
+      "description": "SQL tutorial for data analysis from basic SELECT to aggregate functions, CASE, joins, subqueries, window functions, date formatting, string functions and performance tuning.",
+      "covers": [
+        {
+          "skill": "SQL",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "SQL",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "PostgreSQL Tutorial (Official Docs)",
+      "provider": "PostgreSQL Global Development Group",
+      "url": "https://www.postgresql.org/docs/current/tutorial.html",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official introduction to SQL with PostgreSQL: creating tables, querying, joins, aggregate functions, views, foreign keys, transactions, window functions and inheritance.",
+      "covers": [
+        {
+          "skill": "SQL",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "SQL",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Excel Video Training",
+      "provider": "Microsoft",
+      "url": "https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official Microsoft video lessons on Excel: creating workbooks, formulas and functions, tables, charts, PivotTables, sorting and filtering, and sharing.",
+      "covers": [
+        {
+          "skill": "Microsoft Excel",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Microsoft Excel",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Excel Skills for Business Specialization",
+      "provider": "Macquarie University (Coursera)",
+      "url": "https://www.coursera.org/specializations/excel",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "freemium",
+      "evidence": "university",
+      "description": "Essentials to advanced Excel: formulas, formatting, charts, lookup functions, pivot tables, data validation, dashboards, what-if analysis and macros.",
+      "covers": [
+        {
+          "skill": "Microsoft Excel",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Microsoft Excel",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Microsoft Excel",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Certified: Power BI Data Analyst Associate learning paths",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official self-paced learning paths for PL-300: get and transform data with Power Query, model data with relationships and star schemas, write DAX measures, build reports and dashboards, row-level security, and manage workspaces in the Power BI service.",
+      "covers": [
+        {
+          "skill": "Power BI",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Power BI",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Power BI",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Tableau Free Training Videos",
+      "provider": "Tableau",
+      "url": "https://www.tableau.com/learn/training",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official short videos: connecting to data, the workspace, dimensions and measures, maps, calculated fields, table calculations, level of detail expressions, dashboards and publishing.",
+      "covers": [
+        {
+          "skill": "Tableau",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Tableau",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Tableau",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Khan Academy: Statistics and Probability",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "community",
+      "description": "Free lessons on analysing data, summarising quantitative data, mean, median, standard deviation, probability, random variables, sampling distributions, confidence intervals, significance tests, chi-square and regression.",
+      "covers": [
+        {
+          "skill": "Statistics",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Statistics",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "OpenIntro Statistics",
+      "provider": "OpenIntro",
+      "url": "https://www.openintro.org/book/os/",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "university",
+      "description": "Free open textbook with exercises covering data basics, probability, distributions, foundations for inference, inference for numerical and categorical data, linear regression and multiple regression.",
+      "covers": [
+        {
+          "skill": "Statistics",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Statistics",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Essence of Linear Algebra",
+      "provider": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/topics/linear-algebra",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "expert",
+      "description": "Visual explanations of vectors, linear transformations, matrix multiplication, determinants, inverse matrices, dot products, change of basis, eigenvectors and eigenvalues.",
+      "covers": [
+        {
+          "skill": "Linear Algebra",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Linear Algebra",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Mathematics for Machine Learning Specialization",
+      "provider": "Imperial College London (Coursera)",
+      "url": "https://www.coursera.org/specializations/mathematics-machine-learning",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "freemium",
+      "evidence": "university",
+      "description": "Linear algebra, multivariate calculus and principal component analysis for machine learning, with Python exercises.",
+      "covers": [
+        {
+          "skill": "Linear Algebra",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Linear Algebra",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Linear Algebra",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Kaggle Learn: Pandas",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "platform",
+      "description": "Creating, reading and writing data, indexing, selecting and assigning, summary functions and maps, grouping and sorting, data types and missing values, renaming and combining DataFrames.",
+      "covers": [
+        {
+          "skill": "Pandas",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Pandas",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Kaggle Learn: Data Cleaning",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/data-cleaning",
+      "level": "Intermediate",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "platform",
+      "description": "Handling missing values, scaling and normalisation, parsing dates, character encodings and inconsistent data entry.",
+      "covers": [
+        {
+          "skill": "Pandas",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "ETL",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "pandas Getting Started Tutorials",
+      "provider": "pandas development team",
+      "url": "https://pandas.pydata.org/docs/getting_started/index.html",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official intro tutorials: what kind of data pandas handles, reading and writing tabular data, selecting subsets, plotting, creating columns, summary statistics, reshaping tables, combining tables, time series and text data.",
+      "covers": [
+        {
+          "skill": "Pandas",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Pandas",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Pandas",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "NumPy: The Absolute Basics for Beginners",
+      "provider": "NumPy",
+      "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official guide to creating arrays, indexing and slicing, array operations, broadcasting, reshaping, aggregations and basic linear algebra with NumPy.",
+      "covers": [
+        {
+          "skill": "NumPy",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "NumPy",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Kaggle Learn: Data Visualization",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/data-visualization",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "platform",
+      "description": "Line charts, bar charts and heatmaps, scatter plots, distributions and choosing plot types with Seaborn.",
+      "covers": [
+        {
+          "skill": "Data Visualization",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Data Visualization",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Machine Learning Specialization",
+      "provider": "DeepLearning.AI & Stanford (Coursera), Andrew Ng",
+      "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "freemium",
+      "evidence": "expert",
+      "description": "Supervised learning with linear and logistic regression, gradient descent, regularisation and overfitting, neural networks, decision trees and tree ensembles, unsupervised learning with clustering and anomaly detection, recommender systems and reinforcement learning.",
+      "covers": [
+        {
+          "skill": "Machine Learning",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Machine Learning",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Deep Learning",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "Machine Learning Crash Course",
+      "provider": "Google for Developers",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "level": "Beginner",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "expert",
+      "description": "Linear and logistic regression, classification metrics, working with numerical and categorical data, datasets and generalisation, overfitting, neural networks, embeddings and production ML systems.",
+      "covers": [
+        {
+          "skill": "Machine Learning",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Machine Learning",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Kaggle Learn: Intro to Machine Learning",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "platform",
+      "description": "Decision tree models, model validation, underfitting and overfitting, and random forests with scikit-learn.",
+      "covers": [
+        {
+          "skill": "Machine Learning",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Scikit-learn",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "Kaggle Learn: Intermediate Machine Learning",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+      "level": "Intermediate",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "platform",
+      "description": "Missing values, categorical variables, pipelines, cross-validation, XGBoost gradient boosting and data leakage.",
+      "covers": [
+        {
+          "skill": "Machine Learning",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Scikit-learn",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Machine Learning",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Kaggle Learn: Feature Engineering",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/feature-engineering",
+      "level": "Intermediate",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "platform",
+      "description": "Mutual information, creating features, clustering with K-means, principal component analysis and target encoding.",
+      "covers": [
+        {
+          "skill": "Machine Learning",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "scikit-learn Tutorials and User Guide",
+      "provider": "scikit-learn developers",
+      "url": "https://scikit-learn.org/stable/tutorial/index.html",
+      "level": "Intermediate",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official tutorials on the estimator API, supervised and unsupervised learning, model selection, pipelines, preprocessing, metrics, feature selection and model persistence.",
+      "covers": [
+        {
+          "skill": "Scikit-learn",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Scikit-learn",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Scikit-learn",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Deep Learning Specialization",
+      "provider": "DeepLearning.AI (Coursera), Andrew Ng",
+      "url": "https://www.coursera.org/specializations/deep-learning",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "freemium",
+      "evidence": "expert",
+      "description": "Neural networks and backpropagation, hyperparameter tuning, regularisation and optimisation, structuring ML projects, convolutional neural networks, sequence models with RNNs, LSTMs and attention/transformers.",
+      "covers": [
+        {
+          "skill": "Deep Learning",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Deep Learning",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Deep Learning",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Practical Deep Learning for Coders",
+      "provider": "fast.ai",
+      "url": "https://course.fast.ai/",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "expert",
+      "description": "Top-down practical deep learning: image classification, transfer learning, tabular models, collaborative filtering, NLP, stochastic gradient descent and building models from scratch in PyTorch.",
+      "covers": [
+        {
+          "skill": "Deep Learning",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Deep Learning",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "PyTorch",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "Kaggle Learn: Intro to Deep Learning",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "platform",
+      "description": "Neurons, deep neural networks, stochastic gradient descent, overfitting and underfitting, dropout and batch normalization, and binary classification with Keras.",
+      "covers": [
+        {
+          "skill": "Deep Learning",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "TensorFlow",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "PyTorch Tutorials",
+      "provider": "PyTorch Foundation",
+      "url": "https://pytorch.org/tutorials/",
+      "level": "Beginner",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official tutorials: tensors, datasets and dataloaders, transforms, building models with nn.Module, autograd, optimisation loops, saving and loading models, plus advanced topics.",
+      "covers": [
+        {
+          "skill": "PyTorch",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "PyTorch",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "PyTorch",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "TensorFlow Tutorials",
+      "provider": "Google (TensorFlow)",
+      "url": "https://www.tensorflow.org/tutorials",
+      "level": "Beginner",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official tutorials on Keras basics, loading data with tf.data, customization, distributed training, images, text and deployment.",
+      "covers": [
+        {
+          "skill": "TensorFlow",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "TensorFlow",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "TensorFlow",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Natural Language Processing Specialization",
+      "provider": "DeepLearning.AI (Coursera)",
+      "url": "https://www.coursera.org/specializations/natural-language-processing",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "freemium",
+      "evidence": "expert",
+      "description": "Sentiment analysis with logistic regression and naive Bayes, vector space models, word embeddings, autocorrect and language models, sequence models (RNN, LSTM), named entity recognition, attention models and transformers.",
+      "covers": [
+        {
+          "skill": "Natural Language Processing",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Natural Language Processing",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Natural Language Processing",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Advanced NLP with spaCy",
+      "provider": "Explosion (spaCy)",
+      "url": "https://course.spacy.io/",
+      "level": "Intermediate",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Free interactive course on spaCy: tokenization, linguistic features, rule-based matching, processing pipelines, named entity recognition and training models.",
+      "covers": [
+        {
+          "skill": "Natural Language Processing",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Natural Language Processing",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Hugging Face LLM Course",
+      "provider": "Hugging Face",
+      "url": "https://huggingface.co/learn/llm-course",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Transformer models, using pretrained models and tokenizers, fine-tuning, the Datasets library, sharing models on the Hub, and advanced LLM topics such as fine-tuning and reasoning models.",
+      "covers": [
+        {
+          "skill": "Natural Language Processing",
+          "level": "Advanced"
+        },
+        {
+          "skill": "Large Language Models",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Large Language Models",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Large Language Models",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Stanford CS224N: NLP with Deep Learning",
+      "provider": "Stanford University",
+      "url": "https://web.stanford.edu/class/cs224n/",
+      "level": "Advanced",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "university",
+      "description": "University course on word vectors, neural networks, dependency parsing, recurrent networks, sequence-to-sequence models, attention, transformers, pretraining and large language models.",
+      "covers": [
+        {
+          "skill": "Natural Language Processing",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Natural Language Processing",
+          "level": "Advanced"
+        },
+        {
+          "skill": "Deep Learning",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "DeepLearning.AI Short Courses",
+      "provider": "DeepLearning.AI",
+      "url": "https://www.deeplearning.ai/short-courses/",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "expert",
+      "description": "Short practical courses on prompt engineering, building applications with LLM APIs, retrieval augmented generation, vector databases, LangChain, AI agents and evaluation.",
+      "covers": [
+        {
+          "skill": "Large Language Models",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Large Language Models",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Generative AI with Large Language Models",
+      "provider": "DeepLearning.AI & AWS (Coursera)",
+      "url": "https://www.coursera.org/learn/generative-ai-with-llms",
+      "level": "Intermediate",
+      "duration": "medium",
+      "cost": "freemium",
+      "evidence": "expert",
+      "description": "Generative AI project lifecycle, transformer architecture, prompt engineering, instruction fine-tuning, parameter-efficient fine-tuning (LoRA), reinforcement learning from human feedback and deployment.",
+      "covers": [
+        {
+          "skill": "Large Language Models",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Large Language Models",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Made With ML",
+      "provider": "Made With ML (Goku Mohandas)",
+      "url": "https://madewithml.com/",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "community",
+      "description": "Design, develop, deploy and iterate on production ML: experiment tracking, model versioning, serving, testing, CI/CD workflows, monitoring and orchestration.",
+      "covers": [
+        {
+          "skill": "MLOps",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "MLOps",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "MLOps",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "MLOps Zoomcamp",
+      "provider": "DataTalks.Club",
+      "url": "https://github.com/DataTalksClub/mlops-zoomcamp",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "community",
+      "description": "Free course on experiment tracking and model management with MLflow, orchestration of ML pipelines, model deployment, monitoring and best practices.",
+      "covers": [
+        {
+          "skill": "MLOps",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "MLOps",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "MLOps",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Docker Get Started Guide",
+      "provider": "Docker",
+      "url": "https://docs.docker.com/get-started/",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official guide to containers and images, running containers, writing a Dockerfile, building and pushing images, volumes, networking, multi-container apps with Docker Compose and image-building best practices.",
+      "covers": [
+        {
+          "skill": "Docker",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Docker",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Docker",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Pro Git Book",
+      "provider": "Scott Chacon & Ben Straub (git-scm.com)",
+      "url": "https://git-scm.com/book/en/v2",
+      "level": "Beginner",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Free official book on Git basics, branching and merging, remote repositories, GitHub, rebasing, workflows, hooks and Git internals.",
+      "covers": [
+        {
+          "skill": "Git",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Git",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Git",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Learn Git Branching",
+      "provider": "learngitbranching.js.org",
+      "url": "https://learngitbranching.js.org/",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "community",
+      "description": "Interactive visual exercises on commits, branching, merging, rebasing, cherry-pick and working with remotes.",
+      "covers": [
+        {
+          "skill": "Git",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Git",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "The Missing Semester of Your CS Education",
+      "provider": "MIT",
+      "url": "https://missing.csail.mit.edu/",
+      "level": "Beginner",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "university",
+      "description": "Shell tools and scripting, command-line environment, editors, data wrangling, version control with Git, debugging, metaprogramming and security.",
+      "covers": [
+        {
+          "skill": "Linux",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Linux",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Git",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Linux (LFS101)",
+      "provider": "The Linux Foundation (edX)",
+      "url": "https://www.edx.org/learn/linux/the-linux-foundation-introduction-to-linux",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "freemium",
+      "evidence": "expert",
+      "description": "Linux filesystem, command line operations, processes, file operations, text editors, user environment, text manipulation, networking, bash shell scripting and security.",
+      "covers": [
+        {
+          "skill": "Linux",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Linux",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Linux",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "MDN: An Overview of HTTP",
+      "provider": "Mozilla (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Reference and guides on HTTP: messages, methods, status codes, headers, caching, cookies, CORS and authentication.",
+      "covers": [
+        {
+          "skill": "REST APIs",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "REST APIs",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "FastAPI Tutorial - User Guide",
+      "provider": "FastAPI (Sebasti\u00e1n Ram\u00edrez)",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "level": "Beginner",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official step-by-step guide: path and query parameters, request body with Pydantic, dependencies, security with OAuth2 and JWT, SQL databases, background tasks, testing and bigger applications.",
+      "covers": [
+        {
+          "skill": "FastAPI",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "FastAPI",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "FastAPI",
+          "level": "Advanced"
+        },
+        {
+          "skill": "REST APIs",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Algorithms, Part I",
+      "provider": "Princeton University (Coursera)",
+      "url": "https://www.coursera.org/learn/algorithms-part1",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "freemium",
+      "evidence": "university",
+      "description": "Union-find, analysis of algorithms, stacks and queues, elementary sorts, mergesort, quicksort, priority queues, symbol tables, binary search trees, balanced trees and hash tables.",
+      "covers": [
+        {
+          "skill": "Data Structures and Algorithms",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Data Structures and Algorithms",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Data Structures and Algorithms",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "MIT 6.006 Introduction to Algorithms",
+      "provider": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "university",
+      "description": "Lectures on data structures, sorting, hashing, binary trees, graphs, breadth-first and depth-first search, shortest paths and dynamic programming.",
+      "covers": [
+        {
+          "skill": "Data Structures and Algorithms",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Data Structures and Algorithms",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "MDN Learn Web Development",
+      "provider": "Mozilla (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Structured front-end curriculum: semantic HTML, forms, accessibility, CSS styling basics, box model, flexbox, grid, responsive design, JavaScript fundamentals, DOM scripting, events, fetching data and frameworks.",
+      "covers": [
+        {
+          "skill": "HTML",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "HTML",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "CSS",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "CSS",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "JavaScript",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "The Modern JavaScript Tutorial",
+      "provider": "javascript.info",
+      "url": "https://javascript.info/",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "community",
+      "description": "JavaScript fundamentals, objects, data types, functions, closures, prototypes and classes, error handling, promises and async/await, modules, the DOM, events and the event loop.",
+      "covers": [
+        {
+          "skill": "JavaScript",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "JavaScript",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "JavaScript",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "freeCodeCamp Curriculum (Web, JavaScript, Python, Data)",
+      "provider": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/learn/",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "community",
+      "description": "Free project-based certifications including responsive web design (HTML, CSS, flexbox, grid), JavaScript algorithms and data structures, front end libraries, relational databases, scientific computing with Python and data analysis with Python.",
+      "covers": [
+        {
+          "skill": "HTML",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "CSS",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "CSS",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "JavaScript",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "JavaScript",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "The Odin Project",
+      "provider": "The Odin Project",
+      "url": "https://www.theodinproject.com/",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "community",
+      "description": "Free full stack curriculum: HTML, CSS, JavaScript, Git, Node.js and Express or Ruby on Rails, databases, React and many portfolio projects.",
+      "covers": [
+        {
+          "skill": "HTML",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "CSS",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "JavaScript",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Git",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Node.js",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Node.js",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "React",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "React Official Docs: Learn React",
+      "provider": "Meta (react.dev)",
+      "url": "https://react.dev/learn",
+      "level": "Beginner",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Describing the UI with components and JSX, props, conditional rendering, lists and keys, adding interactivity with state and events, managing state, context, escape hatches with refs and effects, and custom hooks.",
+      "covers": [
+        {
+          "skill": "React",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "React",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Next.js Learn Course",
+      "provider": "Vercel (nextjs.org)",
+      "url": "https://nextjs.org/learn",
+      "level": "Intermediate",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official course building a full-stack app: App Router, layouts and pages, navigation, CSS styling, data fetching, server and client components, streaming, server actions, error handling, authentication and deployment.",
+      "covers": [
+        {
+          "skill": "Next.js",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Next.js",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Next.js",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "TypeScript Handbook",
+      "provider": "Microsoft (typescriptlang.org)",
+      "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "level": "Intermediate",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official handbook: everyday types, narrowing, functions, object types, generics, union types, utility types, modules and declaration files.",
+      "covers": [
+        {
+          "skill": "TypeScript",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "TypeScript",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "TypeScript",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Full Stack Open",
+      "provider": "University of Helsinki",
+      "url": "https://fullstackopen.com/en/",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "university",
+      "description": "React, Redux, Node.js and Express REST APIs, MongoDB with Mongoose, testing, user authentication with tokens, TypeScript, GraphQL, CI/CD and containers.",
+      "covers": [
+        {
+          "skill": "React",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "React",
+          "level": "Advanced"
+        },
+        {
+          "skill": "Node.js",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Node.js",
+          "level": "Advanced"
+        },
+        {
+          "skill": "MongoDB",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "MongoDB",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "REST APIs",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "TypeScript",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "Node.js Learn",
+      "provider": "OpenJS Foundation (nodejs.org)",
+      "url": "https://nodejs.org/en/learn",
+      "level": "Beginner",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official introduction to Node.js, npm, modules, the event loop, asynchronous work, the file system, streams and environment variables.",
+      "covers": [
+        {
+          "skill": "Node.js",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Node.js",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Node.js",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "MongoDB University",
+      "provider": "MongoDB",
+      "url": "https://learn.mongodb.com/",
+      "level": "Beginner",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official free courses on documents and collections, CRUD operations, indexes, the aggregation pipeline, data modeling and schema design patterns.",
+      "covers": [
+        {
+          "skill": "MongoDB",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "MongoDB",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "MongoDB",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Data Engineering Zoomcamp",
+      "provider": "DataTalks.Club",
+      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "community",
+      "description": "Free course on containerization with Docker, workflow orchestration, data ingestion, data warehousing with BigQuery, analytics engineering with dbt, batch processing with Spark and stream processing.",
+      "covers": [
+        {
+          "skill": "Data Warehousing",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Data Warehousing",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "ETL",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "ETL",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "ETL",
+          "level": "Advanced"
+        },
+        {
+          "skill": "Apache Spark",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Apache Spark",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Docker",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "Apache Spark Quick Start and Programming Guides",
+      "provider": "Apache Software Foundation",
+      "url": "https://spark.apache.org/docs/latest/quick-start.html",
+      "level": "Intermediate",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official guides on the Spark shell, Datasets and DataFrames, Spark SQL, RDD programming, structured streaming, MLlib and performance tuning.",
+      "covers": [
+        {
+          "skill": "Apache Spark",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Apache Spark",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Apache Spark",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Apache Airflow Tutorials",
+      "provider": "Apache Software Foundation",
+      "url": "https://airflow.apache.org/docs/apache-airflow/stable/tutorial/index.html",
+      "level": "Intermediate",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official tutorials on DAGs, operators, task dependencies, scheduling, the TaskFlow API, XComs and building a simple data pipeline.",
+      "covers": [
+        {
+          "skill": "Airflow",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Airflow",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "AWS Cloud Practitioner Essentials",
+      "provider": "Amazon Web Services (Coursera)",
+      "url": "https://www.coursera.org/learn/aws-cloud-practitioner-essentials",
+      "level": "Beginner",
+      "duration": "short",
+      "cost": "freemium",
+      "evidence": "official",
+      "description": "Cloud concepts, compute with EC2, global infrastructure, networking with VPC, storage with S3, databases, security and IAM, monitoring, pricing and support.",
+      "covers": [
+        {
+          "skill": "AWS",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "AWS",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "title": "Google Data Analytics Professional Certificate",
+      "provider": "Google (Coursera)",
+      "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+      "level": "Beginner",
+      "duration": "long",
+      "cost": "paid",
+      "evidence": "expert",
+      "description": "Data analysis process, spreadsheets, SQL, data cleaning, data visualization with Tableau, R programming and a capstone case study.",
+      "covers": [
+        {
+          "skill": "Statistics",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "SQL",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Microsoft Excel",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Tableau",
+          "level": "Fundamentals"
+        },
+        {
+          "skill": "Data Visualization",
+          "level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "title": "Python HOWTOs and Library Docs",
+      "provider": "Python Software Foundation",
+      "url": "https://docs.python.org/3/howto/index.html",
+      "level": "Advanced",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official in-depth guides on functional programming with iterators and generators, descriptors, logging, sorting, type hints, asyncio concurrency and performance-related topics.",
+      "covers": [
+        {
+          "skill": "Python",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Think Bayes",
+      "provider": "Allen B. Downey",
+      "url": "https://allendowney.github.io/ThinkBayes2/",
+      "level": "Advanced",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "expert",
+      "description": "Free book with Python code on Bayesian statistics: Bayes's theorem, distributions, estimation, hypothesis testing, comparison and approximate Bayesian computation.",
+      "covers": [
+        {
+          "skill": "Statistics",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Forecasting: Principles and Practice",
+      "provider": "Rob J Hyndman & George Athanasopoulos",
+      "url": "https://otexts.com/fpp3/",
+      "level": "Advanced",
+      "duration": "long",
+      "cost": "free",
+      "evidence": "university",
+      "description": "Free textbook on time series analysis and forecasting: time series graphics and decomposition, exponential smoothing, ARIMA models, regression and forecast evaluation.",
+      "covers": [
+        {
+          "skill": "Statistics",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "NumPy User Guide",
+      "provider": "NumPy",
+      "url": "https://numpy.org/doc/stable/user/index.html",
+      "level": "Advanced",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official user guide covering array creation, indexing, broadcasting, structured arrays, random number generation, linear algebra and memory layout and performance.",
+      "covers": [
+        {
+          "skill": "NumPy",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "NumPy",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Data Visualization",
+      "provider": "Claus O. Wilke",
+      "url": "https://clauswilke.com/dataviz/",
+      "level": "Intermediate",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "expert",
+      "description": "Free book on choosing visualizations, colour use, visualizing distributions, proportions, associations, uncertainty and high-dimensional data, and principles of figure design.",
+      "covers": [
+        {
+          "skill": "Data Visualization",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Data Visualization",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "web.dev: Learn CSS",
+      "provider": "Google (web.dev)",
+      "url": "https://web.dev/learn/css",
+      "level": "Intermediate",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Course on the box model, selectors, cascade and specificity, layout with flexbox and grid, custom properties, animations and transitions, and accessibility.",
+      "covers": [
+        {
+          "skill": "CSS",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "CSS",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "web.dev: Learn Performance",
+      "provider": "Google (web.dev)",
+      "url": "https://web.dev/learn/performance",
+      "level": "Advanced",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Course on web performance: critical rendering path, resource loading and hints, image and font performance, code splitting and lazy loading, and web workers.",
+      "covers": [
+        {
+          "skill": "HTML",
+          "level": "Advanced"
+        },
+        {
+          "skill": "JavaScript",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "MDN: Web Components",
+      "provider": "Mozilla (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_components",
+      "level": "Advanced",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Guides on custom elements, shadow DOM, templates and slots for building reusable web components.",
+      "covers": [
+        {
+          "skill": "HTML",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "BigQuery Documentation",
+      "provider": "Google Cloud",
+      "url": "https://cloud.google.com/bigquery/docs",
+      "level": "Advanced",
+      "duration": "medium",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official documentation on data warehousing in BigQuery: schemas, partitioned and clustered tables, query optimization, cost controls and loading data.",
+      "covers": [
+        {
+          "skill": "Data Warehousing",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "Data Warehousing",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "Airflow Best Practices (Official Docs)",
+      "provider": "Apache Software Foundation",
+      "url": "https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html",
+      "level": "Advanced",
+      "duration": "short",
+      "cost": "free",
+      "evidence": "official",
+      "description": "Official guidance on writing production DAGs, dynamic DAG generation, testing, deployment, monitoring and avoiding common pitfalls.",
+      "covers": [
+        {
+          "skill": "Airflow",
+          "level": "Advanced"
+        }
+      ]
+    },
+    {
+      "title": "AWS Skill Builder",
+      "provider": "Amazon Web Services",
+      "url": "https://skillbuilder.aws/",
+      "level": "Intermediate",
+      "duration": "long",
+      "cost": "freemium",
+      "evidence": "official",
+      "description": "Amazon's official learning platform with free digital courses and paid labs on AWS services including databases, serverless, data analytics (Glue, Redshift), infrastructure as code and cost optimization.",
+      "covers": [
+        {
+          "skill": "AWS",
+          "level": "Intermediate"
+        },
+        {
+          "skill": "AWS",
+          "level": "Advanced"
+        }
+      ]
+    }
+  ]
+}

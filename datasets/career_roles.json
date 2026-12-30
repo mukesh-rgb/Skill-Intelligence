@@ -1,0 +1,575 @@
+{
+  "version": "1.0",
+  "description": "Career roles with required skills. Each requirement has an importance (core/important/optional) and a target competency level; a role requires every subtopic of that skill up to and including the target level. Occupation codes reference O*NET-SOC 2019 and point to the matching ESCO occupation label.",
+  "sources": {
+    "onet": "https://www.onetonline.org/",
+    "esco": "https://esco.ec.europa.eu/en/classification/occupation_main"
+  },
+  "roles": [
+    {
+      "name": "Data Analyst",
+      "slug": "data-analyst",
+      "description": "Collects, cleans and analyses data to answer business questions, and communicates findings through reports and dashboards.",
+      "onet": [
+        {
+          "code": "15-2051.01",
+          "title": "Business Intelligence Analysts",
+          "note": "closest O*NET match; O*NET has no separate 'Data Analyst' code",
+          "url": "https://www.onetonline.org/link/details/15-2051.01"
+        }
+      ],
+      "esco": {
+        "search_label": "data analyst",
+        "note": "Look up this label in the ESCO occupation browser to view the official ESCO skill profile."
+      },
+      "requirements": [
+        {
+          "skill": "SQL",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Microsoft Excel",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Power BI",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Statistics",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Python",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Pandas",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Data Visualization",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Tableau",
+          "importance": "optional",
+          "target_level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "name": "Data Scientist",
+      "slug": "data-scientist",
+      "description": "Builds statistical and machine learning models to extract insight and predictions from data.",
+      "onet": [
+        {
+          "code": "15-2051.00",
+          "title": "Data Scientists",
+          "note": "direct match",
+          "url": "https://www.onetonline.org/link/details/15-2051.00"
+        }
+      ],
+      "esco": {
+        "search_label": "data scientist",
+        "note": "Look up this label in the ESCO occupation browser to view the official ESCO skill profile."
+      },
+      "requirements": [
+        {
+          "skill": "Python",
+          "importance": "core",
+          "target_level": "Advanced"
+        },
+        {
+          "skill": "Statistics",
+          "importance": "core",
+          "target_level": "Advanced"
+        },
+        {
+          "skill": "Machine Learning",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "SQL",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Pandas",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "NumPy",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Scikit-learn",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Data Visualization",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Linear Algebra",
+          "importance": "important",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "Deep Learning",
+          "importance": "optional",
+          "target_level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "name": "Machine Learning Engineer",
+      "slug": "ml-engineer",
+      "description": "Designs, trains, deploys and maintains machine learning models in production systems.",
+      "onet": [
+        {
+          "code": "15-2051.00",
+          "title": "Data Scientists",
+          "note": "closest O*NET match",
+          "url": "https://www.onetonline.org/link/details/15-2051.00"
+        },
+        {
+          "code": "15-1221.00",
+          "title": "Computer and Information Research Scientists",
+          "note": "related",
+          "url": "https://www.onetonline.org/link/details/15-1221.00"
+        }
+      ],
+      "esco": {
+        "search_label": "machine learning engineer",
+        "note": "Look up this label in the ESCO occupation browser to view the official ESCO skill profile."
+      },
+      "requirements": [
+        {
+          "skill": "Python",
+          "importance": "core",
+          "target_level": "Advanced"
+        },
+        {
+          "skill": "Machine Learning",
+          "importance": "core",
+          "target_level": "Advanced"
+        },
+        {
+          "skill": "Deep Learning",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "PyTorch",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Scikit-learn",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "MLOps",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Docker",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Git",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "SQL",
+          "importance": "important",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "Linear Algebra",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "TensorFlow",
+          "importance": "optional",
+          "target_level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "name": "AI / NLP Engineer",
+      "slug": "ai-nlp-engineer",
+      "description": "Builds applications that understand and generate language, using NLP techniques and large language models.",
+      "onet": [
+        {
+          "code": "15-1221.00",
+          "title": "Computer and Information Research Scientists",
+          "note": "closest O*NET match",
+          "url": "https://www.onetonline.org/link/details/15-1221.00"
+        }
+      ],
+      "esco": {
+        "search_label": "artificial intelligence engineer",
+        "note": "Look up this label in the ESCO occupation browser to view the official ESCO skill profile."
+      },
+      "requirements": [
+        {
+          "skill": "Python",
+          "importance": "core",
+          "target_level": "Advanced"
+        },
+        {
+          "skill": "Natural Language Processing",
+          "importance": "core",
+          "target_level": "Advanced"
+        },
+        {
+          "skill": "Large Language Models",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Deep Learning",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "PyTorch",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Machine Learning",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "REST APIs",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "FastAPI",
+          "importance": "optional",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "Git",
+          "importance": "important",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "Docker",
+          "importance": "optional",
+          "target_level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "name": "Backend Developer",
+      "slug": "backend-developer",
+      "description": "Builds the server-side logic, APIs and databases that power applications.",
+      "onet": [
+        {
+          "code": "15-1252.00",
+          "title": "Software Developers",
+          "note": "closest O*NET match",
+          "url": "https://www.onetonline.org/link/details/15-1252.00"
+        }
+      ],
+      "esco": {
+        "search_label": "software developer",
+        "note": "Look up this label in the ESCO occupation browser to view the official ESCO skill profile."
+      },
+      "requirements": [
+        {
+          "skill": "Python",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "SQL",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "REST APIs",
+          "importance": "core",
+          "target_level": "Advanced"
+        },
+        {
+          "skill": "FastAPI",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Git",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Docker",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Linux",
+          "importance": "important",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "Data Structures and Algorithms",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Node.js",
+          "importance": "optional",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "MongoDB",
+          "importance": "optional",
+          "target_level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "name": "Frontend Developer",
+      "slug": "frontend-developer",
+      "description": "Builds the user-facing parts of web applications.",
+      "onet": [
+        {
+          "code": "15-1254.00",
+          "title": "Web Developers",
+          "note": "closest O*NET match",
+          "url": "https://www.onetonline.org/link/details/15-1254.00"
+        },
+        {
+          "code": "15-1255.00",
+          "title": "Web and Digital Interface Designers",
+          "note": "related",
+          "url": "https://www.onetonline.org/link/details/15-1255.00"
+        }
+      ],
+      "esco": {
+        "search_label": "web developer",
+        "note": "Look up this label in the ESCO occupation browser to view the official ESCO skill profile."
+      },
+      "requirements": [
+        {
+          "skill": "HTML",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "CSS",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "JavaScript",
+          "importance": "core",
+          "target_level": "Advanced"
+        },
+        {
+          "skill": "React",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Git",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "TypeScript",
+          "importance": "important",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "Next.js",
+          "importance": "optional",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "REST APIs",
+          "importance": "important",
+          "target_level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "name": "Full Stack Developer",
+      "slug": "full-stack-developer",
+      "description": "Builds both the frontend and backend of web applications.",
+      "onet": [
+        {
+          "code": "15-1254.00",
+          "title": "Web Developers",
+          "note": "closest O*NET match",
+          "url": "https://www.onetonline.org/link/details/15-1254.00"
+        },
+        {
+          "code": "15-1252.00",
+          "title": "Software Developers",
+          "note": "related",
+          "url": "https://www.onetonline.org/link/details/15-1252.00"
+        }
+      ],
+      "esco": {
+        "search_label": "web developer",
+        "note": "Look up this label in the ESCO occupation browser to view the official ESCO skill profile."
+      },
+      "requirements": [
+        {
+          "skill": "HTML",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "CSS",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "JavaScript",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "React",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Node.js",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "SQL",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "REST APIs",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Git",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "MongoDB",
+          "importance": "important",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "Docker",
+          "importance": "optional",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "Next.js",
+          "importance": "optional",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "TypeScript",
+          "importance": "optional",
+          "target_level": "Fundamentals"
+        }
+      ]
+    },
+    {
+      "name": "Data Engineer",
+      "slug": "data-engineer",
+      "description": "Builds and maintains the pipelines and storage systems that move and prepare data for analysis.",
+      "onet": [
+        {
+          "code": "15-1243.01",
+          "title": "Data Warehousing Specialists",
+          "note": "closest O*NET match",
+          "url": "https://www.onetonline.org/link/details/15-1243.01"
+        }
+      ],
+      "esco": {
+        "search_label": "data engineer",
+        "note": "Look up this label in the ESCO occupation browser to view the official ESCO skill profile."
+      },
+      "requirements": [
+        {
+          "skill": "Python",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "SQL",
+          "importance": "core",
+          "target_level": "Advanced"
+        },
+        {
+          "skill": "Data Warehousing",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "ETL",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Apache Spark",
+          "importance": "core",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Airflow",
+          "importance": "important",
+          "target_level": "Intermediate"
+        },
+        {
+          "skill": "Linux",
+          "importance": "important",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "AWS",
+          "importance": "important",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "Docker",
+          "importance": "important",
+          "target_level": "Fundamentals"
+        },
+        {
+          "skill": "Git",
+          "importance": "important",
+          "target_level": "Fundamentals"
+        }
+      ]
+    }
+  ]
+}
